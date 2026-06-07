@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>New Activities — SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/new-activities.css">
+</head>
+<body>
+
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SRC <span>Sports</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html" class="active">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="book.html" class="cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">What's New</p>
+        <h1>New<br><em>Activities</em></h1>
+        <p class="page-hero-sub">Four exciting disciplines have just joined our roster. Explore each programme, meet the coaches, and find a session that fits your schedule.</p>
+      </div>
+      <div class="page-hero-bar"></div>
+    </section>
+
+    <!-- ACTIVITY TABS / CARDS -->
+    <section class="activities-section container" aria-labelledby="activities-heading">
+      <h2 id="activities-heading" class="sr-only">Activity Listings</h2>
+
+      <!-- Tab nav -->
+      <div class="tab-nav" role="tablist" aria-label="New activities">
+        <button class="tab-btn active" role="tab" aria-selected="true"  aria-controls="panel-wrestling"  id="tab-wrestling">🤼 Wrestling</button>
+        <button class="tab-btn"        role="tab" aria-selected="false" aria-controls="panel-taekwondo" id="tab-taekwondo">🥋 Taekwondo</button>
+        <button class="tab-btn"        role="tab" aria-selected="false" aria-controls="panel-judo"      id="tab-judo">🥋 Judo</button>
+        <button class="tab-btn"        role="tab" aria-selected="false" aria-controls="panel-volleyball" id="tab-volleyball">🏐 Volleyball</button>
+      </div>
+
+      <!-- WRESTLING -->
+      <div id="panel-wrestling" class="activity-panel" role="tabpanel" aria-labelledby="tab-wrestling">
+        <div class="activity-grid">
+          <div class="activity-copy">
+            <span class="activity-badge">New · Combat Sports</span>
+            <h3>Wrestling</h3>
+            <p>Our wrestling programme blends freestyle and Greco-Roman techniques, building strength, discipline, and tactical awareness. Suitable for beginners through to competitive athletes.</p>
+            <ul class="feature-list">
+              <li>All skill levels welcome</li>
+              <li>Competition prep available</li>
+              <li>Safety-first training environment</li>
+            </ul>
+            <a href="register.html" class="btn primary">Join This Programme</a>
+          </div>
+          <div class="activity-details">
+            <div class="detail-card">
+              <h4>Coach</h4>
+              <div class="coach-row">
+                <div class="coach-avatar" aria-hidden="true">KA</div>
+                <div>
+                  <strong>Kwame Asante</strong>
+                  <p>National champion · 12 yrs coaching</p>
+                </div>
+              </div>
+            </div>
+            <div class="detail-card">
+              <h4>Training Schedule</h4>
+              <table class="schedule-table">
+                <thead><tr><th>Day</th><th>Time</th><th>Level</th></tr></thead>
+                <tbody>
+                  <tr><td>Monday</td><td>6:00 – 8:00 PM</td><td>Beginner</td></tr>
+                  <tr><td>Wednesday</td><td>6:00 – 8:00 PM</td><td>Intermediate</td></tr>
+                  <tr><td>Saturday</td><td>9:00 – 11:00 AM</td><td>All levels</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAEKWONDO -->
+      <div id="panel-taekwondo" class="activity-panel hidden" role="tabpanel" aria-labelledby="tab-taekwondo">
+        <div class="activity-grid">
+          <div class="activity-copy">
+            <span class="activity-badge">New · Martial Arts</span>
+            <h3>Taekwondo</h3>
+            <p>An Olympic martial art focusing on high, spinning kicks and fast footwork. Our programme covers patterns (poomsae), sparring, and self-defence, leading to graded belt progression.</p>
+            <ul class="feature-list">
+              <li>World Taekwondo–aligned curriculum</li>
+              <li>Belt grading every 3 months</li>
+              <li>Kids and adult classes available</li>
+            </ul>
+            <a href="register.html" class="btn primary">Join This Programme</a>
+          </div>
+          <div class="activity-details">
+            <div class="detail-card">
+              <h4>Coach</h4>
+              <div class="coach-row">
+                <div class="coach-avatar" aria-hidden="true">PM</div>
+                <div>
+                  <strong>Priscilla Mensah</strong>
+                  <p>3rd Dan Black Belt · 8 yrs coaching</p>
+                </div>
+              </div>
+            </div>
+            <div class="detail-card">
+              <h4>Training Schedule</h4>
+              <table class="schedule-table">
+                <thead><tr><th>Day</th><th>Time</th><th>Level</th></tr></thead>
+                <tbody>
+                  <tr><td>Tuesday</td><td>5:00 – 7:00 PM</td><td>Beginner</td></tr>
+                  <tr><td>Thursday</td><td>5:00 – 7:00 PM</td><td>Intermediate</td></tr>
+                  <tr><td>Saturday</td><td>11:00 AM – 1:00 PM</td><td>Advanced</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- JUDO -->
+      <div id="panel-judo" class="activity-panel hidden" role="tabpanel" aria-labelledby="tab-judo">
+        <div class="activity-grid">
+          <div class="activity-copy">
+            <span class="activity-badge">New · Martial Arts</span>
+            <h3>Judo</h3>
+            <p>The "gentle way" — judo teaches throws, holds, and groundwork with an emphasis on using leverage over brute force. Develops balance, reaction time, and resilience.</p>
+            <ul class="feature-list">
+              <li>IJF-recognised techniques</li>
+              <li>Regular inter-academy tournaments</li>
+              <li>Focus on respect and discipline</li>
+            </ul>
+            <a href="register.html" class="btn primary">Join This Programme</a>
+          </div>
+          <div class="activity-details">
+            <div class="detail-card">
+              <h4>Coach</h4>
+              <div class="coach-row">
+                <div class="coach-avatar" aria-hidden="true">EO</div>
+                <div>
+                  <strong>Emmanuel Owusu</strong>
+                  <p>2nd Dan Black Belt · 10 yrs coaching</p>
+                </div>
+              </div>
+            </div>
+            <div class="detail-card">
+              <h4>Training Schedule</h4>
+              <table class="schedule-table">
+                <thead><tr><th>Day</th><th>Time</th><th>Level</th></tr></thead>
+                <tbody>
+                  <tr><td>Monday</td><td>4:00 – 6:00 PM</td><td>Kids (U-14)</td></tr>
+                  <tr><td>Wednesday</td><td>4:00 – 6:00 PM</td><td>Adults</td></tr>
+                  <tr><td>Friday</td><td>5:00 – 7:00 PM</td><td>All levels</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VOLLEYBALL -->
+      <div id="panel-volleyball" class="activity-panel hidden" role="tabpanel" aria-labelledby="tab-volleyball">
+        <div class="activity-grid">
+          <div class="activity-copy">
+            <span class="activity-badge">New · Team Sport</span>
+            <h3>Volleyball</h3>
+            <p>Indoor volleyball training covering serving, passing, setting, spiking and blocking. A great team sport for building communication, coordination, and explosive athleticism.</p>
+            <ul class="feature-list">
+              <li>Indoor 6-a-side and beach variants</li>
+              <li>League participation planned for 2026</li>
+              <li>Open to ages 14 and above</li>
+            </ul>
+            <a href="register.html" class="btn primary">Join This Programme</a>
+          </div>
+          <div class="activity-details">
+            <div class="detail-card">
+              <h4>Coach</h4>
+              <div class="coach-row">
+                <div class="coach-avatar" aria-hidden="true">AA</div>
+                <div>
+                  <strong>Abena Acheampong</strong>
+                  <p>National team alumni · 6 yrs coaching</p>
+                </div>
+              </div>
+            </div>
+            <div class="detail-card">
+              <h4>Training Schedule</h4>
+              <table class="schedule-table">
+                <thead><tr><th>Day</th><th>Time</th><th>Level</th></tr></thead>
+                <tbody>
+                  <tr><td>Tuesday</td><td>7:00 – 9:00 PM</td><td>Beginner</td></tr>
+                  <tr><td>Thursday</td><td>7:00 – 9:00 PM</td><td>Intermediate</td></tr>
+                  <tr><td>Sunday</td><td>10:00 AM – 12:00 PM</td><td>All levels</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY Q&A -->
+    <section class="qa-section" aria-labelledby="qa-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="qa-heading">Community Q&amp;A</h2>
+          <p>Have a question about a new programme? Ask below — our coaches respond within 48 hours.</p>
+        </div>
+
+        <div class="qa-layout">
+          <!-- Ask form -->
+          <form id="qa-form" class="qa-form" novalidate>
+            <label for="qa-name">Your name</label>
+            <input id="qa-name" type="text" placeholder="e.g. Kofi Boateng" required>
+
+            <label for="qa-question">Your question</label>
+            <textarea id="qa-question" rows="4" placeholder="Ask anything about our new programmes…" required></textarea>
+
+            <div class="captcha" id="qa-captcha"></div>
+            <button type="submit" class="btn primary">Submit Question</button>
+          </form>
+
+          <!-- Sample Q&As -->
+          <div class="qa-list" id="qa-list" aria-live="polite">
+            <article class="qa-item">
+              <h3 class="sr-only">Question: Is there a minimum age for the Judo programme?</h3>
+              <p class="qa-q"><strong>Q:</strong> Is there a minimum age for the Judo programme?</p>
+              <p class="qa-a"><strong>A:</strong> We run a dedicated kids class for under-14s on Mondays and a mixed adults session on Wednesdays. Children as young as 8 are welcome.</p>
+              <span class="qa-meta">Coach Emmanuel · 2 days ago</span>
+            </article>
+            <article class="qa-item">
+              <h3 class="sr-only">Question: Do I need my own gear for Taekwondo?</h3>
+              <p class="qa-q"><strong>Q:</strong> Do I need my own gear for Taekwondo?</p>
+              <p class="qa-a"><strong>A:</strong> Beginners can train in comfortable sportswear for the first month. We'll advise on purchasing a dobok once you decide to continue.</p>
+              <span class="qa-meta">Coach Priscilla · 5 days ago</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip">
+      <div class="container cta-strip-inner">
+        <p>Ready to get started?</p>
+        <h2>Pick Your Sport &amp; Book a Trial</h2>
+        <div class="cta-actions">
+          <a href="register.html" class="btn primary">Register Now</a>
+          <a href="book.html" class="btn ghost">Book a Session</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+ <!-- ================= FOOTER (UNTOUCHED) ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <h2 class="footer-logo">SRC Sports Academy</h2>
+        <p>SRC Sports Academy develops champions through professional coaching, competitive sports, and community engagement.</p>
+        <div class="footer-contact-item">📍 Pentecost University, Accra Ghana</div>
+        <div class="footer-contact-item">📞 +233 590 638 265</div>
+        <div class="footer-contact-item">✉ info@srcsportsacademy.edu</div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">News</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Services</h3>
+        <a href="new-activities.html">Sports Programs</a>
+        <a href="book-online.html">Book Training</a>
+        <a href="register.html">Register</a>
+        <a href="#">Community Programs</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Help Center</a>
+        <a href="#">Feedback</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="WhatsApp">💬</a>
+      </div>
+      <p>© 2026 SRC Sports Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ── PAGE-SPECIFIC: Tabs + Q&A form ── */
+    (function () {
+      'use strict';
+
+      /* Tabs */
+      const tabBtns   = document.querySelectorAll('.tab-btn');
+      const panels    = document.querySelectorAll('.activity-panel');
+
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          tabBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+          panels.forEach(p => p.classList.add('hidden'));
+
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          const target = document.getElementById(btn.getAttribute('aria-controls'));
+          if (target) target.classList.remove('hidden');
+        });
+
+        /* Keyboard: arrow keys between tabs */
+        btn.addEventListener('keydown', e => {
+          const btns = [...tabBtns];
+          const idx  = btns.indexOf(btn);
+          if (e.key === 'ArrowRight') { e.preventDefault(); btns[(idx + 1) % btns.length].focus(); btns[(idx + 1) % btns.length].click(); }
+          if (e.key === 'ArrowLeft')  { e.preventDefault(); btns[(idx - 1 + btns.length) % btns.length].focus(); btns[(idx - 1 + btns.length) % btns.length].click(); }
+        });
+      });
+
+      /* Q&A form */
+      const qaForm = document.getElementById('qa-form');
+      const qaList = document.getElementById('qa-list');
+
+      /* Build captcha in the qa form (main.js makeCaptcha won't run for this id) */
+      function makeCaptcha(el) {
+        if (!el) return;
+        const a = Math.floor(Math.random() * 9) + 1;
+        const b = Math.floor(Math.random() * 9) + 1;
+        el.innerHTML = `<label>What is ${a} + ${b}?&nbsp;<input type="number" aria-label="CAPTCHA answer" required data-answer="${a+b}" style="width:70px"></label>`;
+      }
+      makeCaptcha(document.getElementById('qa-captcha'));
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add('show');
+        setTimeout(() => t.classList.remove('show'), 3500);
+      }
+
+      if (qaForm && qaList) {
+        qaForm.addEventListener('submit', e => {
+          e.preventDefault();
+          const captchaInput = qaForm.querySelector('input[data-answer]');
+          if (captchaInput && Number(captchaInput.value) !== Number(captchaInput.dataset.answer)) {
+            showToast('❌ CAPTCHA incorrect. Please try again.');
+            return;
+          }
+          const name = document.getElementById('qa-name').value.trim();
+          const q    = document.getElementById('qa-question').value.trim();
+          if (!name || !q) { showToast('❌ Please fill in all fields.'); return; }
+
+          /* Prepend new Q item */
+          const item = document.createElement('article');
+          item.className = 'qa-item qa-item--new';
+          item.innerHTML = `
+            <h3 class="sr-only">Question: ${q}</h3>
+            <p class="qa-q"><strong>Q:</strong> ${q}</p>
+            <p class="qa-a" style="color:var(--clr-text-muted);font-style:italic">Awaiting coach response…</p>
+            <span class="qa-meta">${name} · just now</span>`;
+          qaList.prepend(item);
+          requestAnimationFrame(() => item.classList.add('visible'));
+
+          showToast('✅ Question submitted! A coach will respond within 48 hours.');
+          qaForm.reset();
+          makeCaptcha(document.getElementById('qa-captcha'));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

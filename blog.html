@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blog — SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/blog.css">
+</head>
+<body>
+
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SRC <span>Sports</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="book.html" class="cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">News &amp; Stories</p>
+        <h1>The SRC<br><em>Blog</em></h1>
+        <p class="page-hero-sub">Academy updates, athlete spotlights, coaching tips, and community stories — all in one place.</p>
+      </div>
+      <div class="page-hero-bar"></div>
+    </section>
+
+    <!-- CATEGORY FILTERS -->
+    <section class="blog-section container" aria-labelledby="blog-heading">
+      <h2 id="blog-heading" class="sr-only">Blog posts</h2>
+
+      <div class="filter-bar" role="group" aria-label="Filter posts by category">
+        <button class="filter-btn active" data-filter="all">All Posts</button>
+        <button class="filter-btn" data-filter="news">📢 News</button>
+        <button class="filter-btn" data-filter="community">🤝 Community</button>
+        <button class="filter-btn" data-filter="coaching">🏋️ Coaching</button>
+        <button class="filter-btn" data-filter="events">🏆 Events</button>
+      </div>
+
+      <!-- FEATURED POST -->
+      <article class="post-featured reveal" data-category="news">
+        <div class="post-featured-meta">
+          <span class="post-tag">News</span>
+          <span class="post-date">May 3, 2026</span>
+        </div>
+        <h2 class="post-featured-title">Academy Opens New Season with Record Enrolment</h2>
+        <p class="post-featured-excerpt">This term marks our biggest intake yet — over 200 new athletes across all 10 disciplines. We sit down with head coach Emmanuel Owusu to talk schedules, ambitions, and what the expansion means for the community.</p>
+        <div class="post-featured-footer">
+          <div class="author-row">
+            <div class="author-avatar">EO</div>
+            <div>
+              <strong>Emmanuel Owusu</strong>
+              <span>Head Coach</span>
+            </div>
+          </div>
+          <a href="#" class="btn primary btn-sm">Read Article →</a>
+        </div>
+      </article>
+
+      <!-- POSTS GRID -->
+      <div class="posts-grid" id="posts-grid">
+
+        <article class="post-card reveal" data-category="community">
+          <div class="post-card-header">
+            <span class="post-tag">Community</span>
+            <span class="post-date">Apr 21, 2026</span>
+          </div>
+          <h3>Reaching the Next Generation: Our School Outreach Programme</h3>
+          <p>How the academy is partnering with six local schools to introduce sport to students who have never had structured coaching.</p>
+          <div class="post-card-footer">
+            <div class="author-row author-row--sm">
+              <div class="author-avatar author-avatar--sm">AA</div>
+              <span>Abena Acheampong</span>
+            </div>
+            <a href="#" class="btn ghost btn-sm">Read →</a>
+          </div>
+        </article>
+
+        <article class="post-card reveal" data-category="coaching">
+          <div class="post-card-header">
+            <span class="post-tag post-tag--coaching">Coaching</span>
+            <span class="post-date">Apr 14, 2026</span>
+          </div>
+          <h3>5 Drills Every Young Wrestler Should Master Before Competing</h3>
+          <p>Coach Kwame Asante breaks down the foundational techniques he puts every beginner through in their first six weeks on the mat.</p>
+          <div class="post-card-footer">
+            <div class="author-row author-row--sm">
+              <div class="author-avatar author-avatar--sm">KA</div>
+              <span>Kwame Asante</span>
+            </div>
+            <a href="#" class="btn ghost btn-sm">Read →</a>
+          </div>
+        </article>
+
+        <article class="post-card reveal" data-category="events">
+          <div class="post-card-header">
+            <span class="post-tag post-tag--events">Events</span>
+            <span class="post-date">Apr 7, 2026</span>
+          </div>
+          <h3>Recap: Regional Taekwondo Invitational — Our Best Result Yet</h3>
+          <p>Three gold medals and a team trophy. We look back at a historic day for SRC Taekwondo and the athletes who made it happen.</p>
+          <div class="post-card-footer">
+            <div class="author-row author-row--sm">
+              <div class="author-avatar author-avatar--sm">PM</div>
+              <span>Priscilla Mensah</span>
+            </div>
+            <a href="#" class="btn ghost btn-sm">Read →</a>
+          </div>
+        </article>
+
+        <article class="post-card reveal" data-category="news">
+          <div class="post-card-header">
+            <span class="post-tag">News</span>
+            <span class="post-date">Mar 28, 2026</span>
+          </div>
+          <h3>Volleyball Joins the Roster — Meet Your New Coaching Team</h3>
+          <p>After months of planning, volleyball officially launched this term. We introduce coach Abena and outline what the first season looks like.</p>
+          <div class="post-card-footer">
+            <div class="author-row author-row--sm">
+              <div class="author-avatar author-avatar--sm">AA</div>
+              <span>Abena Acheampong</span>
+            </div>
+            <a href="#" class="btn ghost btn-sm">Read →</a>
+          </div>
+        </article>
+
+        <article class="post-card reveal" data-category="community">
+          <div class="post-card-header">
+            <span class="post-tag">Community</span>
+            <span class="post-date">Mar 15, 2026</span>
+          </div>
+          <h3>Open Day 2026: What to Expect This July</h3>
+          <p>Our biggest community event returns. Here's everything you need to know about the programme, timetable, and how to register for free trials.</p>
+          <div class="post-card-footer">
+            <div class="author-row author-row--sm">
+              <div class="author-avatar author-avatar--sm">EO</div>
+              <span>Emmanuel Owusu</span>
+            </div>
+            <a href="#" class="btn ghost btn-sm">Read →</a>
+          </div>
+        </article>
+
+        <article class="post-card reveal" data-category="coaching">
+          <div class="post-card-header">
+            <span class="post-tag post-tag--coaching">Coaching</span>
+            <span class="post-date">Mar 3, 2026</span>
+          </div>
+          <h3>Why Mental Toughness Is the Missing Link in Youth Training</h3>
+          <p>Physical skill is table stakes. Coach Priscilla Mensah explains the psychological framework she uses to develop resilient, confident athletes.</p>
+          <div class="post-card-footer">
+            <div class="author-row author-row--sm">
+              <div class="author-avatar author-avatar--sm">PM</div>
+              <span>Priscilla Mensah</span>
+            </div>
+            <a href="#" class="btn ghost btn-sm">Read →</a>
+          </div>
+        </article>
+
+      </div><!-- /posts-grid -->
+
+      <p class="no-results hidden" id="no-results" aria-live="polite">No posts in this category yet — check back soon!</p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+ <!-- ================= FOOTER (UNTOUCHED) ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <h2 class="footer-logo">SRC Sports Academy</h2>
+        <p>SRC Sports Academy develops champions through professional coaching, competitive sports, and community engagement.</p>
+        <div class="footer-contact-item">📍 Pentecost University, Accra Ghana</div>
+        <div class="footer-contact-item">📞 +233 590 638 265</div>
+        <div class="footer-contact-item">✉ info@srcsportsacademy.edu</div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">News</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Services</h3>
+        <a href="new-activities.html">Sports Programs</a>
+        <a href="book-online.html">Book Training</a>
+        <a href="register.html">Register</a>
+        <a href="#">Community Programs</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Help Center</a>
+        <a href="#">Feedback</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="WhatsApp">💬</a>
+      </div>
+      <p>© 2026 SRC Sports Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ── PAGE-SPECIFIC: Blog category filter ── */
+    (function () {
+      'use strict';
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const cards      = document.querySelectorAll('.post-card, .post-featured');
+      const noResults  = document.getElementById('no-results');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filter = btn.dataset.filter;
+          let visible  = 0;
+
+          cards.forEach(card => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('hidden', !match);
+            if (match) visible++;
+          });
+
+          noResults && noResults.classList.toggle('hidden', visible > 0);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

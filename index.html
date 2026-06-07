@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SRC <span>Sports</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="book.html" class="cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/media/football.jpg">
+        <source src="assets/media/hero.mp4" type="video/mp4">
+        <!-- Fallback: static SVG poster will display if video is unavailable -->
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow">Est. 2020 · Accra, Ghana</p>
+        <h1>WHERE CHAMPIONS<br><em>Begin</em></h1>
+        <p class="hero-sub">Developing talent. Building community. Celebrating achievement.</p>
+        <div class="hero-actions">
+          <a href="book.html" class="btn primary">Book a Session</a>
+          <a href="about.html" class="btn ghost">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">↓ Scroll</div>
+    </section>
+
+    <!-- SPORTS OFFERED -->
+    <section class="highlights container" aria-labelledby="highlights-heading">
+      <div class="section-header">
+        <h2 id="highlights-heading">Sports Offered</h2>
+        <p>10 disciplines, one academy — find your game.</p>
+      </div>
+      <div class="sports-ticker" aria-label="Sports ticker" role="region">
+        <div class="ticker-track">
+          <article class="card ticker-item" data-sport="football">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/footbal1.jpg" alt="Football" loading="lazy">
+            </div>
+            <h3>Football</h3>
+          </article>
+          <article class="card ticker-item" data-sport="rugby">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/rugbyy.jpg" alt="Rugby" loading="lazy">
+            </div>
+            <h3>Rugby</h3>
+          </article>
+          <article class="card ticker-item" data-sport="ballet">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/ballet.jpg" alt="Ballet" loading="lazy">
+            </div>
+            <h3>Ballet</h3>
+          </article>
+          <article class="card ticker-item" data-sport="tabletennis">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/tennis.jpg" alt="Table Tennis" loading="lazy">
+            </div>
+            <h3>Table Tennis</h3>
+          </article>
+          <article class="card ticker-item" data-sport="handball">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/handball.jpg" alt="Handball" loading="lazy">
+            </div>
+            <h3>Handball</h3>
+          </article>
+          <article class="card ticker-item" data-sport="gymnastics">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/gym.jpg" alt="Gymnastics" loading="lazy">
+            </div>
+            <h3>Gymnastics</h3>
+          </article>
+          <article class="card ticker-item" data-sport="wrestling">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/wrestle.jpg" alt="Wrestling" loading="lazy">
+            </div>
+            <h3>Wrestling</h3>
+          </article>
+          <article class="card ticker-item" data-sport="taekwondo">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/taekwondo.jpg" alt="Taekwondo" loading="lazy">
+            </div>
+            <h3>Taekwondo</h3>
+          </article>
+          <article class="card ticker-item" data-sport="judo">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/judo.jpg" alt="Judo" loading="lazy">
+            </div>
+            <h3>Judo</h3>
+          </article>
+          <article class="card ticker-item" data-sport="volleyball">
+            <div class="card-media" aria-hidden="true">
+              <img src="assets/media/volley.jpg" alt="Volleyball" loading="lazy">
+            </div>
+            <h3>Volleyball</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs container" aria-labelledby="programs-heading">
+      <div class="section-header">
+        <h2 id="programs-heading">Our Programmes</h2>
+        <p>Structured coaching programmes for all ages and abilities.</p>
+      </div>
+        <div class="program-grid">
+          <article class="program-card">
+          <div class="program-img" data-sport="football" aria-hidden="true">
+            <img src="assets/media/football.jpg" alt="Junior Football Academy">
+          </div>
+          <h3>Junior Football Academy</h3>
+          <p>Weekly coaching sessions focusing on skills, teamwork and fun.</p>
+        </article>
+        <article class="program-card">
+          <div class="program-img" data-sport="rugby" aria-hidden="true">
+            <img src="assets/media/gym.jpg" alt="Rugby Development">
+          </div>
+          <h3>Rugby Development</h3>
+          <p>Strength, tackling fundamentals and game understanding for new players.</p>
+        </article>
+        <article class="program-card">
+          <div class="program-img" data-sport="gymnastics" aria-hidden="true">
+            <img src="assets/media/rugby.jpg" alt="Gymnastics and Movement">
+          </div>
+          <h3>Gymnastics & Movement</h3>
+          <p>Balance, flexibility and core skills taught by accredited coaches.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section container" aria-labelledby="search-heading">
+      <h2 id="search-heading" class="sr-only">Search the site</h2>
+      <div class="search-wrap">
+        <label for="site-search" class="sr-only">Search programs, events, posts</label>
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input id="site-search" type="search" placeholder="Search programs, events, posts…" autocomplete="off">
+      </div>
+      <div id="search-results" class="grid search-results" aria-live="polite"></div>
+    </section>
+
+    <!-- MEDIA COVERAGE -->
+    <section class="media container">
+      <div class="section-header">
+        <h2>Media Coverage</h2>
+        <p>See us in action.</p>
+      </div>
+      <div class="embed">
+        <iframe
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          title="SRC Sports Academy media coverage"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy">
+          <h2>Stay in the Loop</h2>
+          <p>Get the latest news, events, and programme updates straight to your inbox.</p>
+        </div>
+        <form id="newsletter-form" class="newsletter-form" novalidate>
+          <div class="form-row">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" type="email" placeholder="your@email.com" required>
+            <button type="submit" class="btn primary">Subscribe</button>
+          </div>
+          <div class="captcha" id="newsletter-captcha"></div>
+          <p class="form-note">No spam. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- VISITOR COUNTER -->
+    <div class="visitor-bar container">
+      <p>👟 <span id="visitor-count">0</span> visits and counting</p>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">SRC Sports Academy</a>
+        <p class="muted">Developing talent &amp; strengthening community</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="book.html">Book</a></li>
+        </ul>
+      </nav>
+      <div class="footer-newsletter">
+        <form id="footer-newsletter-form" class="newsletter-form" novalidate>
+          <label for="footer-email" class="visually-hidden">Email address</label>
+          <input id="footer-email" type="email" placeholder="Enter email" aria-label="Newsletter email">
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+        <div class="social">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <small>&copy; <span id="year"></span> SRC Sports Academy — <a href="#">Privacy</a> — <a href="#">Terms</a></small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

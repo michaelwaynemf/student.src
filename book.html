@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Book Online — SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/book.css">
+</head>
+<body>
+
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SRC <span>Sports</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="book.html" class="cta active">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Reserve Your Spot</p>
+        <h1>Book a<br><em>Session</em></h1>
+        <p class="page-hero-sub">Pick your sport, choose a date, and we'll confirm your session within 24 hours. No gear required on your first visit.</p>
+      </div>
+      <div class="page-hero-bar"></div>
+    </section>
+
+    <!-- BOOKING LAYOUT -->
+    <section class="book-section container" aria-labelledby="book-heading">
+      <h2 id="book-heading" class="sr-only">Book a Session</h2>
+      <div class="book-layout">
+
+        <!-- FORM -->
+        <div class="form-wrapper">
+          <form id="booking-form" novalidate aria-label="Session booking form">
+
+            <!-- Personal details -->
+            <fieldset>
+              <legend>Your Details</legend>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="b-name">Full name <span aria-hidden="true">*</span></label>
+                  <input id="b-name" name="name" type="text" placeholder="e.g. Kofi Mensah" required autocomplete="name">
+                  <span class="field-error" id="b-name-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="b-email">Email address <span aria-hidden="true">*</span></label>
+                  <input id="b-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+                  <span class="field-error" id="b-email-error" role="alert"></span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="b-phone">Phone number <span class="optional">(optional)</span></label>
+                <input id="b-phone" name="phone" type="tel" placeholder="+233 XX XXX XXXX" autocomplete="tel">
+              </div>
+            </fieldset>
+
+            <!-- Session details -->
+            <fieldset>
+              <legend>Session Details</legend>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="b-sport">Sport <span aria-hidden="true">*</span></label>
+                  <div class="select-wrap">
+                    <select id="b-sport" name="sport" required>
+                      <option value="" disabled selected>Select a sport…</option>
+                      <option value="football">⚽ Football</option>
+                      <option value="rugby">🏉 Rugby</option>
+                      <option value="ballet">🩰 Ballet</option>
+                      <option value="tabletennis">🏓 Table Tennis</option>
+                      <option value="handball">🤾 Handball</option>
+                      <option value="gymnastics">🤸 Gymnastics</option>
+                      <option value="wrestling">🤼 Wrestling</option>
+                      <option value="taekwondo">🥋 Taekwondo</option>
+                      <option value="judo">🥋 Judo</option>
+                      <option value="volleyball">🏐 Volleyball</option>
+                    </select>
+                    <span class="select-arrow" aria-hidden="true">▾</span>
+                  </div>
+                  <span class="field-error" id="b-sport-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="b-level">Your level</label>
+                  <div class="select-wrap">
+                    <select id="b-level" name="level">
+                      <option value="beginner">Beginner</option>
+                      <option value="intermediate">Intermediate</option>
+                      <option value="advanced">Advanced</option>
+                    </select>
+                    <span class="select-arrow" aria-hidden="true">▾</span>
+                  </div>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="b-date">Preferred date <span aria-hidden="true">*</span></label>
+                  <input id="b-date" name="date" type="date" required>
+                  <span class="field-error" id="b-date-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="b-time">Preferred time</label>
+                  <div class="select-wrap">
+                    <select id="b-time" name="time">
+                      <option value="morning">Morning (8 AM – 12 PM)</option>
+                      <option value="afternoon">Afternoon (12 PM – 5 PM)</option>
+                      <option value="evening">Evening (5 PM – 9 PM)</option>
+                    </select>
+                    <span class="select-arrow" aria-hidden="true">▾</span>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="b-notes">Additional notes <span class="optional">(optional)</span></label>
+                <textarea id="b-notes" name="notes" rows="3" placeholder="Any injuries, special requirements, or questions for the coach…"></textarea>
+              </div>
+            </fieldset>
+
+            <!-- CAPTCHA + submit -->
+            <div class="captcha" id="booking-captcha"></div>
+            <p class="required-note"><span aria-hidden="true">*</span> Required fields. Confirmation sent within 24 hours.</p>
+            <button type="submit" class="btn primary btn-full">Confirm Booking →</button>
+
+          </form>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="book-sidebar" aria-label="Booking information">
+
+          <div class="sidebar-card">
+            <h3>How It Works</h3>
+            <ol class="steps-list">
+              <li>
+                <span class="step-num">1</span>
+                <div><strong>Submit your booking</strong><p>Takes under 2 minutes.</p></div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div><strong>We confirm within 24 hrs</strong><p>You'll get an email with the exact time and coach details.</p></div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div><strong>Show up &amp; train</strong><p>No gear needed for your first session — just bring yourself.</p></div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="sidebar-card sidebar-card--accent">
+            <h3>Session Info</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-icon">⏱</span>
+                <div><strong>Duration</strong><p>Sessions run 60 – 90 minutes depending on sport.</p></div>
+              </li>
+              <li>
+                <span class="info-icon">👟</span>
+                <div><strong>What to bring</strong><p>Comfortable sportswear and a water bottle. Equipment provided.</p></div>
+              </li>
+              <li>
+                <span class="info-icon">📍</span>
+                <div><strong>Location</strong><p>SRC Academy Grounds, Main Campus, Accra.</p></div>
+              </li>
+              <li>
+                <span class="info-icon">❌</span>
+                <div><strong>Cancellations</strong><p>Please cancel at least 24 hours in advance by replying to your confirmation email.</p></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Not ready to book?</h3>
+            <p>You can <a href="register.html" class="link">register as a member</a> first for full access to schedules, or <a href="new-activities.html" class="link">browse activities</a> to find the right sport for you.</p>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <!-- ================= FOOTER (UNTOUCHED) ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <h2 class="footer-logo">SRC Sports Academy</h2>
+        <p>SRC Sports Academy develops champions through professional coaching, competitive sports, and community engagement.</p>
+        <div class="footer-contact-item">📍 Pentecost University, Accra Ghana</div>
+        <div class="footer-contact-item">📞 +233 590 638 265</div>
+        <div class="footer-contact-item">✉ info@srcsportsacademy.edu</div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">News</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Services</h3>
+        <a href="new-activities.html">Sports Programs</a>
+        <a href="book-online.html">Book Training</a>
+        <a href="register.html">Register</a>
+        <a href="#">Community Programs</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Help Center</a>
+        <a href="#">Feedback</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="WhatsApp">💬</a>
+      </div>
+      <p>© 2026 SRC Sports Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ── PAGE-SPECIFIC: booking form inline validation ── */
+    (function () {
+      'use strict';
+
+      function setError(inputId, errorId, msg) {
+        const input = document.getElementById(inputId);
+        const err   = document.getElementById(errorId);
+        if (!input || !err) return;
+        if (msg) {
+          err.textContent = msg;
+          input.setAttribute('aria-invalid', 'true');
+          input.setAttribute('aria-describedby', errorId);
+        } else {
+          err.textContent = '';
+          input.removeAttribute('aria-invalid');
+          input.removeAttribute('aria-describedby');
+        }
+      }
+
+      function validateEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+
+      /* Set minimum date to today */
+      const dateInput = document.getElementById('b-date');
+      if (dateInput) dateInput.min = new Date().toISOString().split('T')[0];
+
+      /* Live error clearing */
+      [['b-name','b-name-error'], ['b-email','b-email-error'], ['b-sport','b-sport-error'], ['b-date','b-date-error']].forEach(([id, errId]) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', () => setError(id, errId, ''));
+      });
+
+      const form = document.getElementById('booking-form');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          let valid = true;
+
+          const name = document.getElementById('b-name').value.trim();
+          if (!name) { setError('b-name','b-name-error','Please enter your full name.'); valid = false; }
+          else setError('b-name','b-name-error','');
+
+          const email = document.getElementById('b-email').value.trim();
+          if (!email || !validateEmail(email)) { setError('b-email','b-email-error','Please enter a valid email address.'); valid = false; }
+          else setError('b-email','b-email-error','');
+
+          const sport = document.getElementById('b-sport').value;
+          if (!sport) { setError('b-sport','b-sport-error','Please select a sport.'); valid = false; }
+          else setError('b-sport','b-sport-error','');
+
+          const date = document.getElementById('b-date').value;
+          if (!date) { setError('b-date','b-date-error','Please choose a preferred date.'); valid = false; }
+          else if (new Date(date) < new Date(new Date().toDateString())) { setError('b-date','b-date-error','Please choose a date in the future.'); valid = false; }
+          else setError('b-date','b-date-error','');
+
+          /* CAPTCHA */
+          const captchaInput = form.querySelector('input[data-answer]');
+          if (captchaInput && Number(captchaInput.value) !== Number(captchaInput.dataset.answer)) {
+            const t = document.getElementById('toast');
+            if (t) { t.textContent = '❌ CAPTCHA answer incorrect.'; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3500); }
+            valid = false;
+          }
+
+          if (!valid) return;
+
+          const t = document.getElementById('toast');
+          if (t) { t.textContent = '✅ Booking received! We\'ll confirm within 24 hours.'; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 4500); }
+          form.reset();
+
+          const captchaEl = form.querySelector('.captcha');
+          if (captchaEl) {
+            const a = Math.floor(Math.random()*9)+1, b = Math.floor(Math.random()*9)+1;
+            captchaEl.innerHTML = `<label>What is ${a} + ${b}?&nbsp;<input type="number" aria-label="CAPTCHA answer" required data-answer="${a+b}" style="width:70px"></label>`;
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register — SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/register.css">
+</head>
+<body>
+
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SRC <span>Sports</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html" class="active">Register</a></li>
+          <li><a href="book.html" class="cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Join the Academy</p>
+        <h1>Register<br><em>Today</em></h1>
+        <p class="page-hero-sub">One form, instant access to all 10 sports programmes. Fill in your details and a coach will be in touch within 48 hours.</p>
+      </div>
+      <div class="page-hero-bar"></div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="register-section container" aria-labelledby="register-heading">
+      <h2 id="register-heading" class="sr-only">Register for SRC Sports Academy</h2>
+      <div class="register-layout">
+
+        <!-- FORM -->
+        <div class="form-wrapper">
+          <form id="register-form" novalidate aria-label="Member registration form">
+
+            <!-- Personal details -->
+            <fieldset>
+              <legend>Personal Details</legend>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="fullname">Full name <span aria-hidden="true">*</span></label>
+                  <input id="fullname" name="fullname" type="text" placeholder="e.g. Kofi Mensah" required autocomplete="name">
+                  <span class="field-error" id="fullname-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="dob">Date of birth</label>
+                  <input id="dob" name="dob" type="date" autocomplete="bday">
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="email">Email address <span aria-hidden="true">*</span></label>
+                  <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+                  <span class="field-error" id="email-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone number</label>
+                  <input id="phone" name="phone" type="tel" placeholder="+233 XX XXX XXXX" autocomplete="tel">
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Sport & experience -->
+            <fieldset>
+              <legend>Sport &amp; Experience</legend>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="sport">Preferred sport <span aria-hidden="true">*</span></label>
+                  <div class="select-wrap">
+                    <select id="sport" name="sport" required>
+                      <option value="" disabled selected>Select a sport…</option>
+                      <option value="football">⚽ Football</option>
+                      <option value="rugby">🏉 Rugby</option>
+                      <option value="ballet">🩰 Ballet</option>
+                      <option value="tabletennis">🏓 Table Tennis</option>
+                      <option value="handball">🤾 Handball</option>
+                      <option value="gymnastics">🤸 Gymnastics</option>
+                      <option value="wrestling">🤼 Wrestling</option>
+                      <option value="taekwondo">🥋 Taekwondo</option>
+                      <option value="judo">🥋 Judo</option>
+                      <option value="volleyball">🏐 Volleyball</option>
+                    </select>
+                    <span class="select-arrow" aria-hidden="true">▾</span>
+                  </div>
+                  <span class="field-error" id="sport-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="level">Experience level</label>
+                  <div class="select-wrap">
+                    <select id="level" name="level">
+                      <option value="beginner">Beginner — no prior experience</option>
+                      <option value="intermediate">Intermediate — some training</option>
+                      <option value="advanced">Advanced — competitive level</option>
+                    </select>
+                    <span class="select-arrow" aria-hidden="true">▾</span>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="goals">Training goals <span class="optional">(optional)</span></label>
+                <textarea id="goals" name="goals" rows="3" placeholder="e.g. Fitness, competition prep, social sport…"></textarea>
+              </div>
+            </fieldset>
+
+            <!-- Preferences -->
+            <fieldset>
+              <legend>Preferences</legend>
+              <div class="checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                  <span class="checkbox-custom"></span>
+                  Subscribe to the SRC Sports Academy newsletter
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="consent" name="consent" required>
+                  <span class="checkbox-custom"></span>
+                  I agree to the <a href="#" class="link">Terms of Use</a> and <a href="#" class="link">Privacy Policy</a> <span aria-hidden="true">*</span>
+                </label>
+                <span class="field-error" id="consent-error" role="alert"></span>
+              </div>
+            </fieldset>
+
+            <!-- CAPTCHA + submit -->
+            <div class="captcha" id="register-captcha"></div>
+            <p class="required-note"><span aria-hidden="true">*</span> Required fields</p>
+            <button type="submit" class="btn primary btn-full">Complete Registration →</button>
+
+          </form>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="register-sidebar" aria-label="Registration information">
+          <div class="sidebar-card">
+            <h2>What happens next?</h2>
+            <ol class="steps-list">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Submit your form</strong>
+                  <p>Takes less than 2 minutes.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Coach confirmation</strong>
+                  <p>A coach will email you within 48 hours with schedule details.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Attend your first session</strong>
+                  <p>Show up, meet the team, and get started — no gear required on day one.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="sidebar-card sidebar-card--accent">
+            <h3>All 10 Sports Available</h3>
+            <ul class="sport-chips">
+              <li>⚽ Football</li>
+              <li>🏉 Rugby</li>
+              <li>🩰 Ballet</li>
+              <li>🏓 Table Tennis</li>
+              <li>🤾 Handball</li>
+              <li>🤸 Gymnastics</li>
+              <li>🤼 Wrestling</li>
+              <li>🥋 Taekwondo</li>
+              <li>🥋 Judo</li>
+              <li>🏐 Volleyball</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Questions?</h3>
+            <p>Visit our <a href="new-activities.html" class="link">Activities page</a> for coach info and schedules, or check the <a href="blog.html" class="link">Blog</a> for the latest updates.</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+ <!-- ================= FOOTER (UNTOUCHED) ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <h2 class="footer-logo">SRC Sports Academy</h2>
+        <p>SRC Sports Academy develops champions through professional coaching, competitive sports, and community engagement.</p>
+        <div class="footer-contact-item">📍 Pentecost University, Accra Ghana</div>
+        <div class="footer-contact-item">📞 +233 590 638 265</div>
+        <div class="footer-contact-item">✉ info@srcsportsacademy.edu</div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">News</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Services</h3>
+        <a href="new-activities.html">Sports Programs</a>
+        <a href="book-online.html">Book Training</a>
+        <a href="register.html">Register</a>
+        <a href="#">Community Programs</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Help Center</a>
+        <a href="#">Feedback</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="WhatsApp">💬</a>
+      </div>
+      <p>© 2026 SRC Sports Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ── PAGE-SPECIFIC: inline field validation ── */
+    (function () {
+      'use strict';
+
+      function setError(inputId, errorId, msg) {
+        const input = document.getElementById(inputId);
+        const err   = document.getElementById(errorId);
+        if (!input || !err) return;
+        if (msg) {
+          err.textContent = msg;
+          input.setAttribute('aria-invalid', 'true');
+          input.setAttribute('aria-describedby', errorId);
+        } else {
+          err.textContent = '';
+          input.removeAttribute('aria-invalid');
+          input.removeAttribute('aria-describedby');
+        }
+      }
+
+      function validateEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+
+      /* Live clearing of errors on fix */
+      ['fullname','email','sport'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', () => setError(id, id + '-error', ''));
+      });
+
+      const registerForm = document.getElementById('register-form');
+      if (registerForm) {
+        registerForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          let valid = true;
+
+          const name = document.getElementById('fullname').value.trim();
+          if (!name) { setError('fullname','fullname-error','Please enter your full name.'); valid = false; }
+          else setError('fullname','fullname-error','');
+
+          const email = document.getElementById('email').value.trim();
+          if (!email || !validateEmail(email)) { setError('email','email-error','Please enter a valid email address.'); valid = false; }
+          else setError('email','email-error','');
+
+          const sport = document.getElementById('sport').value;
+          if (!sport) { setError('sport','sport-error','Please select a sport.'); valid = false; }
+          else setError('sport','sport-error','');
+
+          const consent = document.getElementById('consent');
+          if (consent && !consent.checked) {
+            document.getElementById('consent-error').textContent = 'You must agree to the terms to register.';
+            valid = false;
+          } else if (consent) {
+            document.getElementById('consent-error').textContent = '';
+          }
+
+          /* CAPTCHA */
+          const captchaInput = registerForm.querySelector('input[data-answer]');
+          if (captchaInput) {
+            if (Number(captchaInput.value) !== Number(captchaInput.dataset.answer)) {
+              const t = document.getElementById('toast');
+              if (t) { t.textContent = '❌ CAPTCHA answer incorrect.'; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3500); }
+              valid = false;
+            }
+          }
+
+          if (!valid) return;
+
+          const t = document.getElementById('toast');
+          if (t) { t.textContent = '✅ Registration received! A coach will contact you within 48 hours.'; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 4000); }
+          registerForm.reset();
+          /* Re-generate captcha */
+          const captchaEl = registerForm.querySelector('.captcha');
+          if (captchaEl) {
+            const a = Math.floor(Math.random()*9)+1, b = Math.floor(Math.random()*9)+1;
+            captchaEl.innerHTML = `<label>What is ${a} + ${b}?&nbsp;<input type="number" aria-label="CAPTCHA answer" required data-answer="${a+b}" style="width:70px"></label>`;
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Events — SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/events.css">
+</head>
+<body>
+
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SRC <span>Sports</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="book.html" class="cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">What's On</p>
+        <h1>Upcoming<br><em>Events</em></h1>
+        <p class="page-hero-sub">Competitions, open days, and community fixtures — all in one place. Filter by sport or month to find what's right for you.</p>
+      </div>
+      <div class="page-hero-bar"></div>
+    </section>
+
+    <!-- FILTERS + EVENTS -->
+    <section class="events-section container" aria-labelledby="events-heading">
+      <h2 id="events-heading" class="sr-only">Event listings</h2>
+
+      <!-- Filter bar -->
+      <div class="filter-bar" role="group" aria-label="Filter events by sport">
+        <img src="assets/media/footbal1.jpg" alt="Footbal1" aria-hidden="true" class="filter-icon">
+        <img src="assets/media/judo.jpg" alt="Judo" aria-hidden="true" class="filter-icon">
+        <img src="assets/media/taekwondo.jpg" alt="Taekwondo" aria-hidden="true" class="filter-icon">
+        <img src="assets/media/volley.jpg" alt="Volley" aria-hidden="true" class="filter-icon">
+        <img src="assets/media/wrestle.jpg" alt="Wrestle" aria-hidden="true" class="filter-icon">
+        <img src="assets/media/football.jpg" alt="Community events" aria-hidden="true" class="filter-icon">
+      </div>
+
+      <!-- Events grid -->
+      <div class="events-grid" id="events-grid" aria-live="polite">
+
+        <article class="event-card reveal" data-sport="football">
+          <div class="event-date-block">
+            <span class="event-month">Jun</span>
+            <span class="event-day">12</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Football</span>
+            <h3>Inter-University Football Cup</h3>
+            <p>The annual showpiece fixture between regional universities. Expect high-level play, a lively crowd, and trophies on the line.</p>
+            <ul class="event-meta">
+              <li>📍 University Stadium, Main Campus</li>
+              <li>🕐 Kick-off 2:00 PM</li>
+              <li>🎟 Free entry for SRC members</li>
+            </ul>
+            <a href="book.html" class="btn primary btn-sm">Reserve a Spot</a>
+          </div>
+        </article>
+
+        <article class="event-card reveal" data-sport="judo">
+          <div class="event-date-block">
+            <span class="event-month">Jul</span>
+            <span class="event-day">05</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Judo</span>
+            <h3>Regional Judo Championship</h3>
+            <p>Competitors from across the region gather to contest belt categories from U-14 through to senior open weight. Come support our athletes!</p>
+            <ul class="event-meta">
+              <li>📍 Sports Hall, Block C</li>
+              <li>🕐 Weigh-in 9:00 AM · Bouts from 11:00 AM</li>
+              <li>🎟 GHS 10 at the door</li>
+            </ul>
+            <a href="book.html" class="btn primary btn-sm">Reserve a Spot</a>
+          </div>
+        </article>
+
+        <article class="event-card reveal" data-sport="community">
+          <div class="event-date-block">
+            <span class="event-month">Jul</span>
+            <span class="event-day">19</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Community</span>
+            <h3>Academy Open Day</h3>
+            <p>Try any of our 10 sports for free, meet the coaches, and see our facilities up close. Open to all ages — bring the family!</p>
+            <ul class="event-meta">
+              <li>📍 SRC Academy Grounds</li>
+              <li>🕐 10:00 AM – 4:00 PM</li>
+              <li>🎟 Free admission</li>
+            </ul>
+            <a href="book.html" class="btn primary btn-sm">Reserve a Spot</a>
+          </div>
+        </article>
+
+        <article class="event-card reveal" data-sport="taekwondo">
+          <div class="event-date-block">
+            <span class="event-month">Aug</span>
+            <span class="event-day">02</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Taekwondo</span>
+            <h3>Taekwondo Belt Grading Ceremony</h3>
+            <p>Quarterly grading for students across all belt levels. Friends and family warmly encouraged to attend and cheer on the candidates.</p>
+            <ul class="event-meta">
+              <li>📍 Sports Hall, Block C</li>
+              <li>🕐 10:00 AM – 1:00 PM</li>
+              <li>🎟 Free for spectators</li>
+            </ul>
+            <a href="book.html" class="btn primary btn-sm">Reserve a Spot</a>
+          </div>
+        </article>
+
+        <article class="event-card reveal" data-sport="volleyball">
+          <div class="event-date-block">
+            <span class="event-month">Aug</span>
+            <span class="event-day">23</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Volleyball</span>
+            <h3>Volleyball Invitational Tournament</h3>
+            <p>Six teams, one day, winner takes the SRC Cup. Our debut volleyball tournament — a landmark moment for the programme.</p>
+            <ul class="event-meta">
+              <li>📍 University Indoor Court</li>
+              <li>🕐 9:00 AM – 6:00 PM</li>
+              <li>🎟 GHS 5 at the door</li>
+            </ul>
+            <a href="book.html" class="btn primary btn-sm">Reserve a Spot</a>
+          </div>
+        </article>
+
+        <article class="event-card reveal" data-sport="wrestling">
+          <div class="event-date-block">
+            <span class="event-month">Sep</span>
+            <span class="event-day">13</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-tag">Wrestling</span>
+            <h3>Wrestling Interclub Showdown</h3>
+            <p>SRC wrestlers face off against two visiting clubs in a friendly interclub meet. Weight categories from 57 kg through to 97 kg.</p>
+            <ul class="event-meta">
+              <li>📍 Wrestling Room, Block A</li>
+              <li>🕐 3:00 PM – 7:00 PM</li>
+              <li>🎟 Free entry</li>
+            </ul>
+            <a href="book.html" class="btn primary btn-sm">Reserve a Spot</a>
+          </div>
+        </article>
+
+      </div><!-- /events-grid -->
+
+      <p class="no-results hidden" id="no-results" aria-live="polite">No events found for this filter. Check back soon!</p>
+    </section>
+
+    <!-- ADD TO CALENDAR CTA -->
+    <section class="calendar-strip container">
+      <div class="calendar-strip-inner">
+        <div>
+          <h2>Never Miss an Event</h2>
+          <p>Subscribe to the SRC Sports Academy events calendar and get automatic updates.</p>
+        </div>
+        <a href="assets/calendar/src-events.ics" class="btn ghost" download>📅 Download .ics Calendar</a>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip">
+      <div class="container cta-strip-inner">
+        <p>Want to compete?</p>
+        <h2>Register &amp; Join the Action</h2>
+        <div class="cta-actions">
+          <a href="register.html" class="btn primary">Register Now</a>
+          <a href="book.html" class="btn ghost">Book a Session</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+ <!-- ================= FOOTER (UNTOUCHED) ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <h2 class="footer-logo">SRC Sports Academy</h2>
+        <p>SRC Sports Academy develops champions through professional coaching, competitive sports, and community engagement.</p>
+        <div class="footer-contact-item">📍 Pentecost University, Accra Ghana</div>
+        <div class="footer-contact-item">📞 +233 590 638 265</div>
+        <div class="footer-contact-item">✉ info@srcsportsacademy.edu</div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">News</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Services</h3>
+        <a href="new-activities.html">Sports Programs</a>
+        <a href="book-online.html">Book Training</a>
+        <a href="register.html">Register</a>
+        <a href="#">Community Programs</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Help Center</a>
+        <a href="#">Feedback</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="WhatsApp">💬</a>
+      </div>
+      <p>© 2026 SRC Sports Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ── PAGE-SPECIFIC: Event filter ── */
+    (function () {
+      'use strict';
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const cards      = document.querySelectorAll('.event-card');
+      const noResults  = document.getElementById('no-results');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filter = btn.dataset.filter;
+          let visible = 0;
+
+          cards.forEach(card => {
+            const match = filter === 'all' || card.dataset.sport === filter;
+            card.classList.toggle('hidden', !match);
+            if (match) visible++;
+          });
+
+          noResults.classList.toggle('hidden', visible > 0);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
